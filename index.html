@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doomsday Ludo: Avengers Edition</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="overlay"></div>
+    </div>
+    
+    <div class="game-wrapper">
+        <header class="game-header">
+            <h1>MARVEL'S AVENGERS</h1>
+            <h2>DOOMSDAY PROTOCOL</h2>
+        </header>
+
+        <main class="game-container">
+            <!-- Left Sidebar (Iron Man & Thor) -->
+            <aside class="sidebar left-sidebar">
+                <div class="player-card iron-man active">
+                    <div class="avatar iron-man-avatar"></div>
+                    <div class="info">
+                        <h3>Iron Man</h3>
+                        <p>Red Faction</p>
+                    </div>
+                </div>
+                <div class="player-card thor">
+                    <div class="avatar thor-avatar"></div>
+                    <div class="info">
+                        <h3>Thor</h3>
+                        <p>Yellow Faction</p>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Ludo Board Container -->
+            <div class="board-wrapper">
+                <div class="ludo-board" id="board">
+                    <!-- Top Left: Iron Man Base (Red) -->
+                    <div class="base red-base">
+                        <div class="base-inner">
+                            <div class="token-spot"><div class="token red-token"></div></div>
+                            <div class="token-spot"><div class="token red-token"></div></div>
+                            <div class="token-spot"><div class="token red-token"></div></div>
+                            <div class="token-spot"><div class="token red-token"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Top Right: Captain America Base (Blue) -->
+                    <div class="base blue-base">
+                        <div class="base-inner">
+                            <div class="token-spot"><div class="token blue-token"></div></div>
+                            <div class="token-spot"><div class="token blue-token"></div></div>
+                            <div class="token-spot"><div class="token blue-token"></div></div>
+                            <div class="token-spot"><div class="token blue-token"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Left: Thor Base (Yellow) -->
+                    <div class="base yellow-base">
+                        <div class="base-inner">
+                            <div class="token-spot"><div class="token yellow-token"></div></div>
+                            <div class="token-spot"><div class="token yellow-token"></div></div>
+                            <div class="token-spot"><div class="token yellow-token"></div></div>
+                            <div class="token-spot"><div class="token yellow-token"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Right: Doctor Doom Base (Green) -->
+                    <div class="base green-base">
+                        <div class="base-inner">
+                            <div class="token-spot"><div class="token green-token"></div></div>
+                            <div class="token-spot"><div class="token green-token"></div></div>
+                            <div class="token-spot"><div class="token green-token"></div></div>
+                            <div class="token-spot"><div class="token green-token"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Paths (Grid generated via JS or CSS explicit) -->
+                    <!-- Top Path (3x6) -->
+                    <div class="path top-path" id="top-path"></div>
+                    <!-- Bottom Path (3x6) -->
+                    <div class="path bottom-path" id="bottom-path"></div>
+                    <!-- Left Path (6x3) -->
+                    <div class="path left-path" id="left-path"></div>
+                    <!-- Right Path (6x3) -->
+                    <div class="path right-path" id="right-path"></div>
+
+                    <!-- Center Home -->
+                    <div class="center-home">
+                        <div class="home-triangle top-triangle"></div>
+                        <div class="home-triangle right-triangle"></div>
+                        <div class="home-triangle bottom-triangle"></div>
+                        <div class="home-triangle left-triangle"></div>
+                        <div class="portal-core"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar (Cap & Doom) -->
+            <aside class="sidebar right-sidebar">
+                <div class="player-card captain-america">
+                    <div class="avatar cap-avatar"></div>
+                    <div class="info">
+                        <h3>Captain America</h3>
+                        <p>Blue Faction</p>
+                    </div>
+                </div>
+                <div class="player-card doctor-doom">
+                    <div class="avatar doom-avatar"></div>
+                    <div class="info">
+                        <h3>Doctor Doom</h3>
+                        <p>Green Faction</p>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <div class="controls">
+            <div class="dice-wrapper">
+                <div class="dice" id="dice">
+                    <div class="face front">⚀</div>
+                    <div class="face back">⚅</div>
+                    <div class="face right">⚂</div>
+                    <div class="face left">⚃</div>
+                    <div class="face top">⚁</div>
+                    <div class="face bottom">⚄</div>
+                </div>
+            </div>
+            <button id="roll-btn" class="action-btn">INITIATE ROLL</button>
+            <p id="game-status">Iron Man's Turn</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
